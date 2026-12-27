@@ -20,8 +20,8 @@ android {
     applicationId = "com.s4me.tv.remote"
     minSdk = 26
     targetSdk = 36
-    versionCode = 132
-    versionName = "1.0.131"
+    versionCode = 133
+    versionName = "1.0.132"
   }
 
   signingConfigs {
