@@ -20,8 +20,8 @@ android {
         applicationId = "com.s4me.tv"
         minSdk = 23
         targetSdk = 36
-        versionCode = 131
-        versionName = "1.0.130"
+        versionCode = 132
+        versionName = "1.0.131"
     }
 
     signingConfigs {
